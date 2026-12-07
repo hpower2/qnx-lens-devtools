@@ -1,0 +1,6 @@
+     pid tid name               prio STATE       Blocked
+  409610   1 brake_ctrl          63f NANOSLEEP
+  409612   1 lidar_fusion        48f RECEIVE     1
+  409614   1 infotainment_ui     25r RUNNING
+  409616   1 can_logger          10r RECEIVE     1
+  409618   1 devc-can            48f RECEIVE     1

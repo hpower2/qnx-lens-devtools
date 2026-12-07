@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnx-lens"
+version = "1.0.0"
+description = "Zero-dependency QNX SDP 8.0 Host Diagnostics, Kernel Trace (tracelogger/kev) Analyzer, Real-Time Latency Auditor, Interactive Web Visualizer & AI MCP Server"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "QNX-Lens Maintainer" }
+]
+keywords = ["qnx", "qnx8", "rtos", "neutrino", "tracelogger", "slog2", "pidin", "mcp", "realtime", "devtools"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Debuggers",
+  "Topic :: System :: Operating Systems Kernels",
+]
+
+[project.scripts]
+qnx-lens = "qnx_lens.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qnx_lens*"]

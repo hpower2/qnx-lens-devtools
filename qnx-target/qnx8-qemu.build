@@ -1,0 +1,35 @@
+# QNX SDP 8.0 mkifs buildfile snippet for QEMU x86_64 diagnostic image
+# Includes kernel instrumentation (procnto-smp-instr), tracelogger, traceprinter,
+# slog2info, pidin, qconn, and the QNX-Lens rt_workload reproducer.
+
+[virtual=x86_64,multiboot] boot = {
+    startup-x86
+    # Instrumented Neutrino 8.0 microkernel required for tracelogger
+    PATH=/proc/boot:/bin:/usr/bin LD_LIBRARY_PATH=/proc/boot:/lib:/usr/lib procnto-smp-instr -v
+}
+
+[+script] startup-script = {
+    slogger2 &
+    waitfor /dev/slog2
+    devc-ser8250 -e -b115200 &
+    reopen /dev/ser1
+    display_msg "QNX SDP 8.0 QNX-Lens Diagnostic QEMU Image Ready"
+    qconn &
+    [+session] ksh &
+}
+
+[type=link] /bin/sh=/proc/boot/ksh
+[type=link] /dev/console=/dev/ser1
+
+libc.so
+libslog2.so
+
+[data=c]
+ksh
+pidin
+slogger2
+slog2info
+tracelogger
+traceprinter
+qconn
+./rt_workload_x86_64

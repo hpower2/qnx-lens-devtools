@@ -1,0 +1,58 @@
+TRACE_SYSNAME=QNX
+TRACE_RELEASE=8.0.0
+TRACE_MACHINE=x86_64
+TRACE_CYCLES_PER_SEC=1000000000
+TRACE_CPU_NUM=2
+t:0.0us CPU:00 PROCESS:PROCCREATE_NAME pid=409610 name=brake_ctrl
+t:1.0us CPU:00 PROCESS:PROCCREATE_NAME pid=409612 name=lidar_fusion
+t:2.0us CPU:00 PROCESS:PROCCREATE_NAME pid=409614 name=infotainment_ui
+t:3.0us CPU:00 PROCESS:PROCCREATE_NAME pid=409616 name=can_logger
+t:4.0us CPU:00 PROCESS:PROCCREATE_NAME pid=409618 name=devc-can
+t:100.0us CPU:00 THREAD:THREADY pid=409616 tid=1 priority=10
+t:112.0us CPU:00 THREAD:THRUNNING pid=409616 tid=1 priority=10
+t:157.0us CPU:00 THREAD:THREADY pid=409610 tid=1 priority=63
+t:165.0us CPU:00 THREAD:THRUNNING pid=409610 tid=1 priority=63
+t:180.0us CPU:00 THREAD:THMUTEX pid=409610 tid=1 priority=63 owner_pid=409616 owner_tid=1 sync=0x804a100
+t:185.0us CPU:00 THREAD:THREADY pid=409614 tid=1 priority=25
+t:189.0us CPU:00 THREAD:THRUNNING pid=409614 tid=1 priority=25
+t:489.0us CPU:00 INT:INT_ENTR irq=11
+t:574.0us CPU:00 INT:INT_EXIT irq=11
+t:2289.0us CPU:00 THREAD:THNANOSLEEP pid=409614 tid=1 priority=25
+t:2299.0us CPU:00 THREAD:THRUNNING pid=409616 tid=1 priority=10
+t:2329.0us CPU:00 THREAD:THREADY pid=409610 tid=1 priority=63
+t:2539.0us CPU:00 THREAD:THRUNNING pid=409610 tid=1 priority=63
+t:2559.0us CPU:01 THREAD:THSEND pid=409612 tid=1 priority=48 server_pid=409618 server_tid=1 chid=ch1
+t:2899.0us CPU:01 THREAD:THREPLY pid=409618 tid=1 priority=15 client_pid=409612 client_tid=1 chid=ch1
+t:2939.0us CPU:00 THREAD:THNANOSLEEP pid=409610 tid=1 priority=63
+t:4939.0us CPU:00 THREAD:THREADY pid=409616 tid=1 priority=10
+t:4951.0us CPU:00 THREAD:THRUNNING pid=409616 tid=1 priority=10
+t:4996.0us CPU:00 THREAD:THREADY pid=409610 tid=1 priority=63
+t:5004.0us CPU:00 THREAD:THRUNNING pid=409610 tid=1 priority=63
+t:5019.0us CPU:00 THREAD:THMUTEX pid=409610 tid=1 priority=63 owner_pid=409616 owner_tid=1 sync=0x804a100
+t:5024.0us CPU:00 THREAD:THREADY pid=409614 tid=1 priority=25
+t:5028.0us CPU:00 THREAD:THRUNNING pid=409614 tid=1 priority=25
+t:5328.0us CPU:00 INT:INT_ENTR irq=11
+t:5413.0us CPU:00 INT:INT_EXIT irq=11
+t:7128.0us CPU:00 THREAD:THNANOSLEEP pid=409614 tid=1 priority=25
+t:7138.0us CPU:00 THREAD:THRUNNING pid=409616 tid=1 priority=10
+t:7168.0us CPU:00 THREAD:THREADY pid=409610 tid=1 priority=63
+t:7378.0us CPU:00 THREAD:THRUNNING pid=409610 tid=1 priority=63
+t:7398.0us CPU:01 THREAD:THSEND pid=409612 tid=1 priority=48 server_pid=409618 server_tid=1 chid=ch1
+t:7738.0us CPU:01 THREAD:THREPLY pid=409618 tid=1 priority=15 client_pid=409612 client_tid=1 chid=ch1
+t:7778.0us CPU:00 THREAD:THNANOSLEEP pid=409610 tid=1 priority=63
+t:9778.0us CPU:00 THREAD:THREADY pid=409616 tid=1 priority=10
+t:9790.0us CPU:00 THREAD:THRUNNING pid=409616 tid=1 priority=10
+t:9835.0us CPU:00 THREAD:THREADY pid=409610 tid=1 priority=63
+t:9843.0us CPU:00 THREAD:THRUNNING pid=409610 tid=1 priority=63
+t:9858.0us CPU:00 THREAD:THMUTEX pid=409610 tid=1 priority=63 owner_pid=409616 owner_tid=1 sync=0x804a100
+t:9863.0us CPU:00 THREAD:THREADY pid=409614 tid=1 priority=25
+t:9867.0us CPU:00 THREAD:THRUNNING pid=409614 tid=1 priority=25
+t:10167.0us CPU:00 INT:INT_ENTR irq=11
+t:10252.0us CPU:00 INT:INT_EXIT irq=11
+t:11967.0us CPU:00 THREAD:THNANOSLEEP pid=409614 tid=1 priority=25
+t:11977.0us CPU:00 THREAD:THRUNNING pid=409616 tid=1 priority=10
+t:12007.0us CPU:00 THREAD:THREADY pid=409610 tid=1 priority=63
+t:12217.0us CPU:00 THREAD:THRUNNING pid=409610 tid=1 priority=63
+t:12237.0us CPU:01 THREAD:THSEND pid=409612 tid=1 priority=48 server_pid=409618 server_tid=1 chid=ch1
+t:12577.0us CPU:01 THREAD:THREPLY pid=409618 tid=1 priority=15 client_pid=409612 client_tid=1 chid=ch1
+t:12617.0us CPU:00 THREAD:THNANOSLEEP pid=409610 tid=1 priority=63

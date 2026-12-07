@@ -1,0 +1,5 @@
+Jan 01 00:00:00.000100  rt_workload.409610  100  INFO     QNX 8.0 ADAS brake_ctrl started (prio=63 SCHED_FIFO)
+Jan 01 00:00:00.000180  rt_workload.409610  101  WARNING  brake_ctrl mutex 0x804a100 contention detected (holder pid=409616 prio=10)
+Jan 01 00:00:00.002490  rt_workload.409610  102  ERROR    brake_ctrl deadline miss: cycle latency 2350us > 1000us SLA
+Jan 01 00:00:00.002900  devc-can.409618     201  WARNING  IRQ 11 handler duration 85us exceeded 50us real-time budget
+Jan 01 00:00:00.005200  rt_workload.409610  102  ERROR    brake_ctrl deadline miss: cycle latency 2340us > 1000us SLA
